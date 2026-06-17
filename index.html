@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neymar Jr. | Blog do Craque</title>
+    <style>
+        /* Configurações Gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(135deg, #002f6c, #0056b3);
+            color: #fff;
+            padding: 50px 20px;
+            text-align: center;
+            border-bottom: 5px solid #fecb00;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #e0e8f5;
+        }
+
+        /* Menu de Navegação - Sticky Corrigido */
+        nav {
+            background-color: #111;
+            text-align: center;
+            position: -webkit-sticky; /* Suporte para Safari */
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 15px 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #fecb00;
+        }
+
+        /* Layout em Duas Colunas */
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 2.5fr 1fr;
+            gap: 30px;
+        }
+
+        /* Área dos Posts */
+        main {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .post {
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .post h2 {
+            color: #002f6c;
+            margin-bottom: 10px;
+        }
+
+        .post .data {
+            font-size: 0.85rem;
+            color: #888;
+            margin-bottom: 15px;
+        }
+
+        .post p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .btn-leia {
+            display: inline-block;
+            background-color: #008f39;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-leia:hover {
+            background-color: #006b2b;
+        }
+
+        /* Barra Lateral (Sidebar) */
+        aside {
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            height: fit-content;
+        }
+
+        aside h3 {
+            color: #002f6c;
+            margin-bottom: 15px;
+            border-bottom: 3px solid #fecb00;
+            padding-bottom: 5px;
+        }
+
+        aside ul {
+            list-style: none;
+        }
+
+        aside ul li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            font-size: 0.95rem;
+        }
+
+        aside ul li strong {
+            color: #0056b3;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #111;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+
+        /* Responsividade para Celulares */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+            nav ul li {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Neymar Jr. Fan Blog</h1>
+        <p>Acompanhe os passos, a história e a magia do nosso eterno camisa 10</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#historia">História</a></li>
+            <li><a href="#titulos">Títulos</a></li>
+        </ul>
+    </nav>
+
+    <div class="container" id="inicio">
+        
+        <main>
+            <article class="post" id="historia">
+                <h2>O Início de Tudo: O Menino da Vila</h2>
+                <div class="data">Postado em 17 de Junho de 2026</div>
+                <p>Neymar Jr. começou a chamar a atenção do mundo inteiro ainda muito jovem nas categorias de base do Santos FC. Com sua habilidade rara, ousadia e os famosos cortes de cabelo moicano, ele liderou o Peixe na conquista da histórica Copa Libertadores de 2011, além de títulos da Copa do Brasil e Campeonatos Paulistas.</p>
+                <a href="#" class="btn-leia">Ler Post Completo</a>
+            </article>
+
+            <article class="post">
+                <h2>O Domínio Europeu: Barcelona e PSG</h2>
+                <div class="data">Postado em 10 de Junho de 2026</div>
+                <p>Ao se transferir para o futebol europeu, Neymar fez história no Barcelona formando o lendário trio "MSN" ao lado de Messi e Suárez, onde conquistou a UEFA Champions League. Mais tarde, desafiou as expectativas ao ir para o PSG, tornando-se a contratação mais cara da história e levando o clube francês a patamares inéditos no cenário europeu.</p>
+                <a href="#" class="btn-leia">Ler Post Completo</a>
+            </article>
+        </main>
+
+        <aside id="titulos">
+            <h3>Ficha Técnica</h3>
+            <ul>
+                <li><strong>Nome:</strong> Neymar da Silva Santos Jr.</li>
+                <li><strong>Nascimento:</strong> 05/02/1992</li>
+                <li><strong>Posição:</strong> Atacante / Meia</li>
+            </ul>
+
+            <br>
+
+            <h3>Grandes Conquistas</h3>
+            <ul>
+                <li>🏆 Libertadores (2011)</li>
+                <li>🏆 Champions League (2015)</li>
+                <li>🥇 Ouro Olímpico (2016)</li>
+                <li>🏆 Confederações (2013)</li>
+            </ul>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Blog Neymar Jr. Todos os direitos reservados aos fãs.</p>
+    </footer>
+
+</body>
+</html>
